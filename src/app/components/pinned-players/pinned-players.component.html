@@ -1,0 +1,11 @@
+<div class="pinned__players">
+    <div *ngFor="let player of pinnedPlayers" class="pinned__player">
+        <div class="pinned__player-name">{{ player.name }} </div>
+        <div class="pinned__player-rank">Consensus: {{player.consensusRank}}</div>
+        <div class="pinned__player-rank">Eisenberg: {{player.eisenbergRank}}</div>
+        <div class="pinned__player-rank">Richard: {{player.richardRank}}</div>
+        <div class="pinned__player-rank">Cummings: {{player.cummingsRank}}</div>
+        <div class="pinned__player-average"> {{player.averageRank}} <span><button class="remove-button" (click)="unpinPlayer.emit(player)">x</button></span></div>
+        
+    </div>
+</div>

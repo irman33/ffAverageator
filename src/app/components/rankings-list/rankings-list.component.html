@@ -1,0 +1,16 @@
+<div class="rankings">
+    <div class="rankings__expert">{{expertName}}</div>
+    <div class="rankings__table-row rankings__table--header">
+        <div class="rankings__table-rank">RK</div>
+        <div class="rankings__table-player">PLAYER</div>
+        <div class="rankings__table-bye">BYE</div>
+    </div>
+    <div 
+        class="rankings__table-row" 
+        *ngFor="let player of rankings;"
+    >
+        <div class="rankings__table-rank">{{player.rank}}.</div>
+        <div class="rankings__table-player">{{player.name}}</div>
+        <div class="rankings__table-bye">{{player.bye}}</div>
+    </div>
+</div>

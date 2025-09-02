@@ -1,0 +1,41 @@
+.rankings {
+    display: flex;
+    flex-direction: column;
+    width: 230px;
+
+    &__expert {
+        font-size: 12px;
+        font-weight: bold;
+        padding: 8px;
+        text-align: center;
+        background-color:#e6e6b7;
+    }
+    &__table {
+        &-row {
+        display: flex;
+        flex-direction: row;
+        justify-content: start;
+        gap: 8px;
+        font-size: 12px;
+        padding: 8px;
+        background-color:#e6e6b7;
+    }
+    &-rank {
+        font-size: 16px;
+        font-weight: 700;
+    }
+    &-player {
+        flex: 1;
+        text-align: left;
+    }
+    
+    &--header{
+            font-weight: bold;
+            border-bottom: 2px solid #e6e6b7;
+            padding-bottom: 0.5rem;
+            background-color: #f5f5dc;
+        }
+
+        
+    }
+}
